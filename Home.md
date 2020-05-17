@@ -6,7 +6,7 @@ See the examples below.
 
 ***
 ## Example 1 - String JSON to Custom Object
-    import jsontoobject as jo
+    from json2object import jsontoobject as jo
 
     class Student:
         def __init__(self):
@@ -37,7 +37,7 @@ See the examples below.
     Fighting
 
 ## Example 2 - JSON Dictionary to Custom Object
-    import jsontoobject as jo
+    from json2object import jsontoobject as jo
     import json 
 
     class Student:
