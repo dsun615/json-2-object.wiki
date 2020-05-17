@@ -1,8 +1,7 @@
 Below are some code examples that can be copied and tested.
 
-# Example 1
-
-import jsontoobject
+## Example 1
+import jsontoobject as jo
 
 class Student:
     def __init__(self):
@@ -28,3 +27,4 @@ data = '''{
 model = Student()
 print(data)
 result = jo.deserialize(data, model)
+`
