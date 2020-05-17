@@ -1,4 +1,4 @@
-This is a simple package that deserializes json to your custom model include custom attributes and child objects. 
+This is a simple Python package that deserializes json to your custom model include custom attributes and child objects. 
 
 It can return a single model or a list of the models. This will allow you to access through the model's attributes. 
 
